@@ -18,3 +18,4 @@ def calculate_result(marks):
         "average": average,
         "status": status
     }
+    # update application code
